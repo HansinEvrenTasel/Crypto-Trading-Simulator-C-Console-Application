@@ -1,0 +1,9 @@
+﻿  ProgramlamayaGirisOdev2.cpp
+C:\Users\evren\Downloads\ProgramlayaGiris2\ProgramlamayaGirisOdev2\ProgramlamayaGirisOdev2.cpp(76,16): warning C4244: 'return': 'double' - 'int' dönüşümü; veri kaybı olabilir
+C:\Users\evren\Downloads\ProgramlayaGiris2\ProgramlamayaGirisOdev2\ProgramlamayaGirisOdev2.cpp(120,78): warning C4244: '=': 'double' - 'int' dönüşümü; veri kaybı olabilir
+C:\Users\evren\Downloads\ProgramlayaGiris2\ProgramlamayaGirisOdev2\ProgramlamayaGirisOdev2.cpp(128,69): warning C4244: '=': 'double' - 'int' dönüşümü; veri kaybı olabilir
+C:\Users\evren\Downloads\ProgramlayaGiris2\ProgramlamayaGirisOdev2\ProgramlamayaGirisOdev2.cpp(139,82): warning C4244: '=': 'double' - 'int' dönüşümü; veri kaybı olabilir
+C:\Users\evren\Downloads\ProgramlayaGiris2\ProgramlamayaGirisOdev2\ProgramlamayaGirisOdev2.cpp(158,73): warning C4244: '=': 'double' - 'int' dönüşümü; veri kaybı olabilir
+C:\Users\evren\Downloads\ProgramlayaGiris2\ProgramlamayaGirisOdev2\ProgramlamayaGirisOdev2.cpp(192,24): warning C4553: '==': ifade sonucu kullanılmıyor; '=' kullanmak mı istediniz?
+C:\Users\evren\Downloads\ProgramlayaGiris2\ProgramlamayaGirisOdev2\ProgramlamayaGirisOdev2.cpp(209,1): warning C4715: 'Hesap::tarih': tüm denetim yolları değer döndürmez
+  ProgramlamayaGirisOdev2.vcxproj -> C:\Users\evren\Downloads\ProgramlayaGiris2\x64\Debug\ProgramlamayaGirisOdev2.exe

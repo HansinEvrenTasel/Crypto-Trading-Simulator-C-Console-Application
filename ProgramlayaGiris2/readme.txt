@@ -1,0 +1,1 @@
+Kod ProgramlamayaGirisOdev2 klasörünün içinde c++ Source şeklindedir.
